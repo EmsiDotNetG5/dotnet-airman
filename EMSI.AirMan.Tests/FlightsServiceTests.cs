@@ -13,6 +13,8 @@ public class FlightsServiceTests : TestsBase
 {
     //System Under Test
     private readonly FlightsService _sut;
+    
+    //dependencies
     private readonly Mock<IFlightsRepository> _flightsRepositoryMock = new();
 
     public FlightsServiceTests()
