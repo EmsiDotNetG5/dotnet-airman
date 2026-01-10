@@ -7,7 +7,7 @@ using MapsterMapper;
 
 namespace EMSI.AirMan.Bookings;
 
-public class BookingsService : IBookingsService
+internal class BookingsService : IBookingsService
 {
     private readonly IBookingsRepository _bookingsRepository;
     private readonly IPassengersRepository _passengersRepository;

@@ -5,7 +5,7 @@ namespace EMSI.AirMan.Infrastructure.Databaase.Bookings;
 
 internal class BookingRepository : RepositoryBase<UnitOfWork, BookingDao, Guid>, IBookingsRepository
 {
-    protected BookingRepository(UnitOfWork context) : base(context)
+    public BookingRepository(UnitOfWork context) : base(context)
     {
     }
 }

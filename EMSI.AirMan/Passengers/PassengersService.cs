@@ -7,7 +7,7 @@ using MapsterMapper;
 
 namespace EMSI.AirMan.Passengers;
 
-public class PassengersService : IPassengersService
+internal class PassengersService : IPassengersService
 {
     private readonly IPassengersRepository _repository;
     private readonly IUnitOfWork _unitOfWork;

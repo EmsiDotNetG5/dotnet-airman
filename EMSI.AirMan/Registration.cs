@@ -20,7 +20,6 @@ public static class Registration
         //mapper
         var config = TypeAdapterConfig.GlobalSettings;
         config.Scan(typeof(Registration).Assembly);
-
         services.AddSingleton(config);
         services.AddScoped<IMapper, Mapper>();
         
