@@ -24,8 +24,8 @@ public class FlightsServiceTests : TestsBase
     [AutoData]
     public async Task SearchFlightsAsync_DepartureOnly_ReturnsFlights(string departureFrom, string arrivalTo, DateTime departureDateTime, bool directFlightOnly)
     {
-        var departureDate = DateOnly.FromDateTime(departureDateTime);
         //arrange
+        var departureDate = DateOnly.FromDateTime(departureDateTime);
         var flights = Fixture.Build<FlightDao>().CreateMany(3).ToList();
         _flightsRepositoryMock.Setup(m => m.GetAllQueryable()).Returns(flights.AsQueryable());
         flights[0].DepartureDate = departureDateTime;
@@ -47,12 +47,12 @@ public class FlightsServiceTests : TestsBase
     [AutoData]
     public async Task SearchFlightsAsync_RoundTrip_ReturnsFlights(string departureFrom, string arrivalTo, DateTime departureDateTime, DateTime returnDateTime, bool directFlightOnly)
     {
+        //arrange
         var departureDate = DateOnly.FromDateTime(departureDateTime);
         var returnDate = DateOnly.FromDateTime(returnDateTime);
-        
-        //arrange
         var flights = Fixture.Build<FlightDao>().CreateMany(3).ToList();
         _flightsRepositoryMock.Setup(m => m.GetAllQueryable()).Returns(flights.AsQueryable());
+        
         //Departure
         flights[0].DepartureDate = departureDateTime;
         flights[0].DepartureFrom = departureFrom;
