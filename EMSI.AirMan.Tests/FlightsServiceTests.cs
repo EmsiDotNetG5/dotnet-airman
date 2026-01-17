@@ -19,7 +19,7 @@ public class FlightsServiceTests : TestsBase
 
     public FlightsServiceTests()
     {
-        _sut = new FlightsService(_flightsRepositoryMock.Object, Mapper);
+        _sut = new FlightsService(_flightsRepositoryMock.Object, base.Mapper);
     }
 
     [Theory]

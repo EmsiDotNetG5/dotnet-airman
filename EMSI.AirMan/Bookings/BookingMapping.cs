@@ -8,10 +8,9 @@ public class BookingMapping : IRegister
 {
     public void Register(TypeAdapterConfig config)
     {
-        config.NewConfig<Booking, BookingDao>()
-            .Map(dest => dest.FlightId, src => src.Flight.Id)
-            .Map(dest => dest.PassengerId, src => src.Passenger.Id);
-        
         config.NewConfig<BookingDao, Booking>();
+        config.NewConfig<Booking, BookingDao>()
+            .Map(dest => dest.PassengerId, src => src.Passenger.Id)
+            .Map(dest => dest.FlightId, src => src.Flight.Id);
     }
 }

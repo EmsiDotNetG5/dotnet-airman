@@ -13,4 +13,5 @@ public class BookingDao
     public PassengerDao Passenger { get; set; }
     public DateTime? CheckingDate { get; set; }
     public DateTime? CancellationDate { get; set; }
+    public string? CancelReason { get; set; }
 }

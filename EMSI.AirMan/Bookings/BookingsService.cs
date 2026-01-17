@@ -14,7 +14,6 @@ internal class BookingsService : IBookingsService
     private readonly IUnitOfWork _unitOfWork;
     private readonly IMapper _mapper;
     
-
     public BookingsService(IBookingsRepository bookingsRepository, IPassengersRepository passengersRepository, IMapper mapper, IUnitOfWork unitOfWork)
     {
         _bookingsRepository = bookingsRepository;

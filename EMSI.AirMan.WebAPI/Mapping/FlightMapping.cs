@@ -9,5 +9,6 @@ public class FlightMapping : IRegister
     public void Register(TypeAdapterConfig config)
     {
         config.NewConfig<Flight, FlightDto>();
+        config.NewConfig<FlightDto, Flight>();
     }
 }
